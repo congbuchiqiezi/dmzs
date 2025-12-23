@@ -1,0 +1,11 @@
+{
+"applinks": {
+        "apps": [],
+        "details": [
+            {
+                "appID": "LU2C2T6GQR.com.yuejuanjia.teacher",
+                "paths": ["/applink/*"]
+            }
+        ]
+    }
+}

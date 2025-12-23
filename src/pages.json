@@ -1,0 +1,642 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": ""
+      }
+    },
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录"
+      }
+    },
+    {
+      "path": "pages/login/password",
+      "style": {
+        "navigationBarTitleText": ""
+      }
+    },
+    {
+      "path": "pages/me/bindStudent",
+      "style": {
+        "navigationBarTitleText": "绑定学生"
+      }
+    },
+    {
+      "path": "pages/me/me"
+    },
+    {
+      "path": "pages/me/setting",
+      "style": {
+        "navigationBarTitleText": "设置"
+      }
+    },
+    {
+      "path": "pages/me/studentInfo",
+      "style": {
+        "navigationBarTitleText": "学生信息"
+      }
+    },
+    {
+      "path": "pages/login/forgetPassword",
+      "style": {
+        "navigationBarTitleText": "忘记密码"
+      }
+    },
+    {
+      "path": "pages/login/resetPassword",
+      "style": {
+        "navigationBarTitleText": "重置密码"
+      }
+    },
+    {
+      "path": "pages/agreement/app/privacy",
+      "style": {
+        "navigationBarTitleText": "隐私政策"
+      }
+    },
+    {
+      "path": "pages/agreement/app/permit",
+      "style": {
+        "navigationBarTitleText": "应用使用许可"
+      }
+    },
+    {
+      "path": "pages/agreement/app/childPrivacy",
+      "style": {
+        "navigationBarTitleText": "儿童隐私政策"
+      }
+    },
+    {
+      "path": "pages/agreement/privacy",
+      "style": {
+        "navigationBarTitleText": "隐私政策"
+      }
+    },
+    {
+      "path": "pages/agreement/permit",
+      "style": {
+        "navigationBarTitleText": "应用使用许可"
+      }
+    },
+    {
+      "path": "pages/agreement/childPrivacy",
+      "style": {
+        "navigationBarTitleText": "儿童隐私政策"
+      }
+    },
+    {
+      "path": "pages/agreement/index",
+      "style": {
+        "navigationBarTitleText": "会员协议"
+      }
+    },
+    {
+      "path": "pages/paperDetail/index",
+      "style": {
+        "navigationBarTitleText": "原卷/答题卡/小题分"
+      }
+    },
+    {
+      "path": "pages/edit/editInfo",
+      "style": {
+        "navigationBarTitleText": "编辑信息"
+      }
+    },
+    {
+      "path": "pages/edit/editArea",
+      "style": {
+        "navigationBarTitleText": "选择地区"
+      }
+    },
+    {
+      "path": "pages/questionDetail/examQuestionDetail",
+      "style": {
+        "navigationBarTitleText": "错题详情"
+      }
+    },
+    {
+      "path": "pages/questionDetail/kbQuestionDetail",
+      "style": {
+        "navigationBarTitleText": "错题详情"
+      }
+    },
+    {
+      "path": "pages/questionDetail/uploadQuestionDetail",
+      "style": {
+        "navigationBarTitleText": "错题详情"
+      }
+    },
+    {
+      "path": "pages/home/index"
+    },
+    {
+      "path": "pages/export/index"
+    },
+    {
+      "path": "pages/export/record",
+      "style": {
+        "navigationBarTitleText": "导出记录"
+      }
+    },
+    {
+      "path": "pages/export/pdf",
+      "style": {
+        "navigationBarTitleText": ""
+      }
+    },
+    {
+      "path": "pages/export/schedule",
+      "style": {
+        "navigationBarTitleText": "导出"
+      }
+    },
+    {
+      "path": "pages/growth/exchange",
+      "style": {
+        "navigationBarTitleText": "功能券"
+      }
+    },
+    {
+      "path": "pages/growth/reportHistory",
+      "style": {
+        "navigationBarTitleText": "单次报告清单"
+      }
+    },
+    {
+      "path": "pages/growth/reportHistoryNew",
+      "style": {
+        "navigationBarTitleText": "单次报告清单"
+      }
+    },
+    {
+      "path": "pages/examArena/gossipReport",
+      "style": {
+        "navigationBarTitleText": "八卦报告"
+      }
+    },
+    {
+      "path": "pages/examArena/examPk",
+      "style": {
+        "navigationBarTitleText": "成绩PK"
+      }
+    },
+    {
+      "path": "pages/examArena/privacy",
+      "style": {
+        "navigationBarTitleText": "隐私"
+      }
+    },
+    {
+      "path": "pages/examArena/cross",
+      "style": {
+        "navigationBarTitleText": "班级穿越"
+      }
+    },
+    {
+      "path": "pages/examArena/simulation",
+      "style": {
+        "navigationBarTitleText": "模拟成绩"
+      }
+    },
+    {
+      "path": "pages/examArena/simulationResult",
+      "style": {
+        "navigationBarTitleText": "我的模拟结果"
+      }
+    },
+    {
+      "path": "pages/jointReport/jointReport",
+      "style": {
+        "navigationBarTitleText": "联考报告"
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "knowledgePages",
+      "pages": [
+        {
+          "path": "paperDownload/index",
+          "style": {
+            "navigationBarTitleText": "试卷下载"
+          }
+        },
+        {
+          "path": "paperDownload/myPaper",
+          "style": {
+            "navigationBarTitleText": "我的试卷"
+          }
+        },
+        {
+          "path": "paperDownload/previousPaper",
+          "style": {
+            "navigationBarTitleText": "本校往届真卷"
+          }
+        },
+        {
+          "path": "paperDownload/previousList"
+        },
+        {
+          "path": "paperDetail/detail"
+        },
+        {
+          "path": "paperDetail/knowledgeCard",
+          "style": {
+            "navigationBarTitleText": "知识卡片"
+          }
+        },
+        {
+          "path": "paperDetail/pointAnalysis",
+          "style": {
+            "navigationBarTitleText": "试卷分析预览"
+          }
+        },
+        {
+          "path": "paperDetail/questionDetail",
+          "style": {
+            "navigationBarTitleText": "题目详情"
+          }
+        }
+      ]
+    },
+    {
+      "root": "smartPractice",
+      "pages": [
+        {
+          "path": "index/index",
+          "style": {
+            "navigationBarTitleText": "智能练习"
+          }
+        },
+        {
+          "path": "practice/smartAnalyse",
+          "style": {
+            "navigationBarTitleText": "题目解析"
+          }
+        },
+        {
+          "path": "practice/questionNavigation",
+          "style": {
+            "navigationBarTitleText": "题目导航"
+          }
+        },
+        {
+          "path": "practice/selfeComment",
+          "style": {
+            "navigationBarTitleText": "自我评价"
+          }
+        },
+        {
+          "path": "practice/record",
+          "style": {
+            "navigationBarTitleText": "练习记录"
+          }
+        },
+        {
+          "path": "practice/report",
+          "style": {
+            "navigationBarTitleText": "练习报告"
+          }
+        }
+      ]
+    },
+    {
+      "root": "practicePages",
+      "pages": [
+        {
+          "path": "index/index",
+          "style": {
+            "navigationBarTitleText": "练习"
+          }
+        },
+        {
+          "path": "practice/setting",
+          "style": {
+            "navigationBarTitleText": "练习设置"
+          }
+        },
+        {
+          "path": "practice/record",
+          "style": {
+            "navigationBarTitleText": "练习记录"
+          }
+        },
+        {
+          "path": "practice/index"
+        },
+        {
+          "path": "practice/singleReport",
+          "style": {
+            "navigationBarTitleText": "练习报告"
+          }
+        },
+        {
+          "path": "practice/questionsAnalysis",
+          "style": {
+            "navigationBarTitleText": "试题解析"
+          }
+        }
+      ]
+    },
+    {
+      "root": "questionPages",
+      "pages": [
+        {
+          "path": "index/index",
+          "style": {
+            "navigationBarTitleText": "AI错题本"
+          }
+        },
+        {
+          "path": "question/record",
+          "style": {
+            "navigationBarTitleText": "错题复习记录"
+          }
+        },
+        {
+          "path": "question/recycleList",
+          "style": {
+            "navigationBarTitleText": "错题回收站"
+          }
+        },
+        {
+          "path": "question/questionList",
+          "style": {
+            "navigationBarTitleText": "错题列表"
+          }
+        },
+        {
+          "path": "question/knowledge",
+          "style": {
+            "navigationBarTitleText": "薄弱知识点"
+          }
+        },
+        {
+          "path": "question/examQuestion",
+          "style": {
+            "navigationBarTitleText": "考试错题"
+          }
+        },
+        {
+          "path": "question/summary",
+          "style": {
+            "navigationBarTitleText": "学情总结"
+          }
+        },
+        {
+          "path": "question/review",
+          "style": {
+            "navigationBarTitleText": "复习错题"
+          }
+        }
+      ]
+    },
+    {
+      "root": "improvePages",
+      "pages": [
+        {
+          "path": "improve",
+          "style": {
+            "navigationBarTitleText": "错题订正"
+          }
+        },
+        {
+          "path": "topicDetail"
+        }
+      ]
+    },
+    {
+      "root": "uni_modules/yjj-fe-uni-module/examPages",
+      "pages": [
+        {
+          "path": "index/index"
+        },
+        {
+          "path": "index/list",
+          "style": {
+            "navigationBarTitleText": "历次考试"
+          }
+        },
+        {
+          "path": "index/medal",
+          "style": {
+            "navigationBarTitleText": "考试勋章"
+          }
+        },
+        {
+          "path": "index/share",
+          "style": {
+            "navigationBarTitleText": ""
+          }
+        },
+        {
+          "path": "index/feedback",
+          "style": {
+            "navigationBarTitleText": "反馈建议"
+          }
+        },
+        {
+          "path": "academicReport/academicReport",
+          "style": {
+            "navigationBarTitleText": "学情报告"
+          }
+        },
+        {
+          "path": "academicReport/scoreSummary",
+          "style": {
+            "navigationBarTitleText": "成绩总览"
+          }
+        },
+        {
+          "path": "academicReport/subjectAnalysis",
+          "style": {
+            "navigationBarTitleText": "学科分析"
+          }
+        },
+        {
+          "path": "academicReport/loseSummary",
+          "style": {
+            "navigationBarTitleText": "失分总结"
+          }
+        },
+        {
+          "path": "academicReport/reportExample",
+          "style": {
+            "navigationBarTitleText": "报告样例"
+          }
+        },
+        {
+          "path": "exactImprove/exactImprove",
+          "style": {
+            "navigationBarTitleText": "精准提升"
+          }
+        },
+        {
+          "path": "exactImprove/record",
+          "style": {
+            "navigationBarTitleText": "练习记录",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "exactImprove/subtopic",
+          "style": {
+            "navigationBarTitleText": "查看小题分",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "examArena/examArena",
+          "style": {
+            "navigationBarTitleText": "考试竞技场"
+          }
+        },
+        {
+          "path": "examRecord/index",
+          "style": {
+            "navigationBarTitleText": "考试档案"
+          }
+        },
+        {
+          "path": "examRecord/historyExams",
+          "style": {
+            "navigationBarTitleText": "历次考试"
+          }
+        },
+        {
+          "path": "examRecord/scoreTrend",
+          "style": {
+            "navigationBarTitleText": "成绩趋势"
+          }
+        },
+        {
+          "path": "examRecord/examPk",
+          "style": {
+            "navigationBarTitleText": "考试PK"
+          }
+        },
+        {
+          "path": "examRecord/pkRecord",
+          "style": {
+            "navigationBarTitleText": "PK记录"
+          }
+        },
+        {
+          "path": "examRecord/subjectExpress",
+          "style": {
+            "navigationBarTitleText": "学科表现"
+          }
+        },
+        {
+          "path": "examRecord/knowledge",
+          "style": {
+            "navigationBarTitleText": "薄弱知识点",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "onlinePractice/index",
+          "style": {
+            "navigationBarTitleText": "在线练习"
+          }
+        },
+        {
+          "path": "exam/claim",
+          "style": {
+            "navigationBarTitleText": "认领考试列表"
+          }
+        },
+        {
+          "path": "exam/paper",
+          "style": {
+            "navigationBarTitleText": "根据答题卡认领"
+          }
+        }
+      ]
+    },
+    {
+      "root": "uni_modules/yjj-fe-uni-module/memberPages",
+      "pages": [
+        {
+          "path": "member/member",
+          "style": {
+            "navigationBarTitleText": "开通会员"
+          }
+        },
+        {
+          "path": "member/unpaid",
+          "style": {
+            "navigationBarTitleText": "继续支付"
+          }
+        },
+        {
+          "path": "member/orderList",
+          "style": {
+            "navigationBarTitleText": "我的订单"
+          }
+        }
+      ]
+    },
+    {
+      "root": "uni_modules/yjj-fe-uni-module/assignmentsPages",
+      "pages": [
+        {
+          "path": "index/index",
+          "style": {
+            "navigationBarTitleText": "作业",
+            "enablePullDownRefresh": true
+          }
+        },
+        {
+          "path": "practice/questions",
+          "style": {
+            "navigationBarTitleText": "作答"
+          }
+        },
+        {
+          "path": "report/index",
+          "style": {
+            "navigationBarTitleText": "作业报告"
+          }
+        }
+      ]
+    }
+  ],
+  "easycom": {
+    "custom": {
+      "^u-(.*)": "uview-plus/components/u-$1/u-$1.vue",
+      "^up-(.*)": "uview-plus/components/u-$1/u-$1.vue"
+    }
+  },
+  "tabBar": {
+    "color": "#939393",
+    "selectedColor": "#00C196",
+    "borderStyle": "white",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "iconPath": "static/tabBar/tab_icon_sy_default.png",
+        "selectedIconPath": "static/tabBar/tab_icon_sy_selected.png",
+        "text": "查成绩"
+      },
+      {
+        "pagePath": "pages/me/me",
+        "iconPath": "static/tabBar/tab_icon_wd_default.png",
+        "selectedIconPath": "static/tabBar/tab_icon_wd_selected.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "好分宝",
+    "navigationBarBackgroundColor": "#fff",
+    "h5": {
+      "navigationStyle": "custom"
+    }
+  }
+}

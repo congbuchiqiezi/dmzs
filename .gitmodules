@@ -1,0 +1,10 @@
+[submodule "src/uni_modules/hfs-fe-uni-plugins"]
+	path = src/uni_modules/hfs-fe-uni-plugins
+	url = git@git.iyunxiao.com:HFS-FE/hfs-fe-uni-plugins.git
+	branch = master
+	ignore = all
+[submodule "src/uni_modules/yjj-fe-uni-module"]
+	path = src/uni_modules/yjj-fe-uni-module
+	url = git@git.iyunxiao.com:yuejuanjia-c/yjj-fe-uni-module.git
+	branch = master
+	ignore = all
